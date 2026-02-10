@@ -1,4 +1,4 @@
-package tn.esprit.tpfoyer;
+package tn.esprit.tpfoyer.entities;
 import jakarta.persistence.*;
 
 @Entity

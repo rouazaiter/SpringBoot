@@ -1,5 +1,6 @@
-package tn.esprit.tpfoyer;
+package tn.esprit.tpfoyer.entities;
 import jakarta.persistence.*;
+
 import java.util.Date;
 
 @Entity
